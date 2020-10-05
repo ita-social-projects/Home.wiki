@@ -1,1 +1,1 @@
-![Application layering](https://ibb.co/Qk3hpcq)
+![Application layering](https://i.ibb.co/ypcKdRM/Blank-diagram.png)
