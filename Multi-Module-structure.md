@@ -5,6 +5,7 @@
     * home-java-client
     * hometypescript
   * data
+  * data-migration
   * service
   * app
   * api-tests
