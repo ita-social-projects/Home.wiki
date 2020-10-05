@@ -4,8 +4,8 @@
   * home-clients
     * home-java-client
     * home-typescript-client
-  * data
-  * data-migration
-  * service
-  * app
-  * api-tests
+  * home-data
+  * home-data-migration
+  * home-service
+  * home-app
+  * home-api-tests
