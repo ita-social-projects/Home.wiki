@@ -3,7 +3,7 @@
   * home-server-stub
   * home-clients
     * home-java-client
-    * hometypescript
+    * home-typescript-client
   * data
   * data-migration
   * service
