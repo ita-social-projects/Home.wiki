@@ -1,6 +1,6 @@
 * home-project pom
   * home-open-api
-  * home-server-stub
+  * home-server-generator
   * home-clients
     * home-java-client
     * home-typescript-client
