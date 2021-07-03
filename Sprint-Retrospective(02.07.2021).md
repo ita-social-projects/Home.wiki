@@ -1,7 +1,6 @@
 ## Sprint problems
 
 * Expanded the task during the sprint without discussing;
-* Communication with BA;
 * Protracted communication with BA;
 * There is no understanding of how to work in a team on one task;
 * There are no business requests in the ticket;
